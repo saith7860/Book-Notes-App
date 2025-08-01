@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Form</title>
+</head>
+<style>
+
+    .edit-container {
+    margin-top: 20px;
+    margin-left: 20%;
+    margin-right: 20%;
+    padding: 30px;
+    background: #ffffffcc;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.edit-heading {
+    text-align: center;
+    color: #00695c;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.edit-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.edit-form label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #004d40;
+}
+
+.edit-form input[type="text"],
+.edit-form input[type="number"],
+.edit-form textarea {
+    padding: 10px;
+    border: 1px solid #b2dfdb;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    resize: vertical;
+    background-color: #f0fdfb;
+    color: #333;
+}
+
+.edit-form textarea {
+    height: 120px;
+}
+
+ .submitBtn {
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    align-self: flex-start;
+}
+
+/* .submitBtn:hover {
+    background-color: #004d40;
+}  */
+
+/* Responsive for smaller screens */
+@media screen and (max-width: 600px) {
+    .edit-container {
+        padding: 20px;
+    }
+
+    .edit-heading {
+        font-size: 1.5rem;
+    }
+
+    .edit-form input,
+    .edit-form textarea {
+        font-size: 0.95rem;
+    }
+}
+</style>
+<body>
+    <div class="edit-container">
+        <h1 class="edit-heading">Edit Book</h1>
+
+        <form action="/edit" method="post" class="edit-form">
+            <input type="text" name="id" value="<%= findId.id %>" hidden>
+
+            <label for="title">Title</label>
+            <input type="text" name="title" value="<%= findId.booktitle %>" readonly>
+
+            <label for="notes">Notes</label>
+            <textarea name="notes" id="notes"><%= findId.booknotes %></textarea>
+
+            <label for="rating">Rating (out of 5)</label>
+            <input type="number" name="rating" value="<%= findId.bookrating %>" min="1" max="5">
+
+            <button class="submitBtn">Submit</button>
+        </form>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="sytles/main.css">
+    <title>Books</title>
+    
+</head>
+<body>
+    <div class="heading">
+        <h1 class="nameHeading">Muhammad Shaheer Zafar</h1>
+    </div>
+    <div class="readBooks">
+        <h2 class="readBooks">The books I have read are listed below:</h2>
+    </div>
+    <hr>
+    <div class="books">
+        
+        <% books.forEach(book => { %>
+             <h1 class="booktitle">Title:<%= book.booktitle %></h1>
+             <h3 class="booknotes">My notes:<%= book.booknotes %></h3>
+             <h4 class="bookrating">My rating: <%= book.bookrating %>/5</h4>
+
+             <form action="/edit" method="get">   
+            <input type="text" name="id" id="" hidden value="<%= book.id %>">   
+            <input class="editBtn" type="submit" value="Edit">
+             </form>
+            <br> <br>
+       <%  }) %>
+    </div>
+</body>
+</html>

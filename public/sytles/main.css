@@ -1,0 +1,118 @@
+/* body{
+    margin-left: 20%;
+    margin-right: 20%;
+    
+} */
+/* Reset some basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f3f4f6, #e0f7fa);
+    color: #333;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* Heading Styles */
+.heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.nameHeading {
+    font-size: 2.5rem;
+    color: #00695c;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.readBooks h2 {
+    font-size: 1.5rem;
+    text-align: center;
+    color: #00796b;
+    margin-bottom: 10px;
+}
+
+/* Divider */
+hr {
+    border: none;
+    height: 2px;
+    background: #80cbc4;
+    margin: 20px auto;
+    width: 80%;
+}
+
+/* Book Container */
+.books {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background: #ffffffcc;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Individual Book Styles */
+.booktitle {
+    font-size: 1.8rem;
+    color: #004d40;
+    margin-top: 15px;
+}
+
+.booknotes {
+    font-size: 1.1rem;
+    margin-top: 10px;
+    color: #37474f;
+    background-color: #f1f8e9;
+    padding: 10px;
+    border-left: 4px solid #689f38;
+    border-radius: 6px;
+}
+
+.bookrating {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #33691e;
+}
+
+/* Edit Button Styles */
+.editBtn {
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px;
+}
+
+.editBtn:hover {
+    background-color: #004d40;
+}
+/* Edit page designing */
+/* ===== Edit Form Styles ===== */
+
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+    .booktitle {
+        font-size: 1.4rem;
+    }
+
+    .readBooks h2 {
+        font-size: 1.2rem;
+    }
+
+    .booknotes {
+        font-size: 1rem;
+    }
+
+    .bookrating {
+        font-size: 1rem;
+    }
+}
